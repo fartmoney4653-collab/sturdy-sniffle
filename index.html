@@ -138,39 +138,32 @@
     </div>
 
     <script>
-        const asciiLogo = `.::.     :      +&$.         ::.     ::     .:     $&&X     
- &&&&:   X&&   x&&&&&&       &&&&:   X&&x    &&&  X&&&&&&&   
- &&&&&   X&&  x&&&&&&&&     :&&&&x   X&&x    &&& ;&&&&&&&&x  
- &&&&&:  X&&  &&&&&&&&&$    x&&&&&   X&&x    &&&;&&&X  x&&&  
- &&&&&&  X&& $&&&& ;&&&&    &&&&&&   X&&x    &&&x&&&+   &&&. 
- &&&&&&; X&&;&&&&    &&&+   &&&&&&.  X&&X    &&&x&&&&        
- &&&&&&& X&&x&&&:    &&&&  .&&&x&&+  X&&&&&&&&&&x&&&&&&&&X   
- &&&&&&&+X&&$&&&     ;&&&  +&&X.&&&  X&&&&&&&&&&;&&&&&&&&&x  
- &&&.&&&&&&&$&&&     :&&&  $&&; &&&  X&&&&&&&&&& ;&&&&&&&&&  
- &&& &&&&&&&$&&&     +&&&  &&&  $&&. X&&&&&&&&&&   &&&&&&&&  
- &&& :&&&&&&+&&&;    &&&$  &&&&&&&&+ X&&x    &&&       &&&&. 
- &&&  &&&&&&.&&&&   ;&&&: ;&&&&&&&&& X&&x    &&&+&&&.  X&&&  
- &&&  ;&&&&& +&&&&&&&&&&  X&&&&&&&&& X&&x    &&&+&&&X  &&&&  
- &&&   &&&&&  &&&&&&&&&:  &&&:   &&& X&&x    &&& X&&&&&&&&x  
- &&&   ;&&&&   &&&&&&&X   &&&    X&&;$&&x    &&&  &&&&&&&&   
- &&&    &&&&    $&&&&:   .&&x    :&&xX&&+    &&&   $&&&&&    
-:::::::::::::::::;x+::::::.. .:::...................:;;......
-$         .X$X  .       $$+   x$x      Xx  :  X$x .X$:   ;$$$
-$          X$X          $x     xx      .x  .  ;$x  X:     x$$
-$          X$X          X      :x       +  .   $x  +       X$
-$          X$X          x       ;  :;.  +  .   xx  :   .   X$
-$          X$X  .      .+  ;$:  :  x$X  +  .   ;x     x$:  x$
-$$$+  $$x  X$X  x$X  x$$.  X$x  .  x$X  +  .    x    .X$x  x$
-$$$+  $$x  X$X  x$X  x$$   $$X     +X;  x  .    :    :X$$$$$$
-$$$+  $$x  X$X  x$X  x$X  .$$X.        ;x  . .       :$$$$$$$
-$$$+  $$x  X$X  x$X  x$X  .$$X.        $x  . ;       :$$x+;X$
-$$$+  $$x  X$X  x$X  x$$.  $$X         :x  . +.      :X$:  ;$
-$$$+  $$x  x$x  x$X  x$$:  X$+  .  xX   x  . x+       x$x  ;$
-$$$+  $$x   .   X$X  x$$x  .x   :  x$:  +  . xx    .  ;X   ;$
-$$$+  $$X      :X$X  x$$X      .+  x$:  +  . xX    ;       ;$
-$$$+  $$$;     x$$X  x$$$:     +x  x$;  +  . x$;   x       ;$
-$$$+  $$$X.   :X$$X  x$$$X    :$x  x$+  +  . x$x   X+    + ;$
-$$$X+x$$$$$x+x$$$$$++X$$$$X: +$$XxxX$$++X++x+X$$x+x$$x. x$+x$`;
+        const asciiLogo = `____                                                                                                    
+        ,'  , \`.                                                        ,--,                                      
+     ,-+-,.' _ |                       ,---.        ,---,             ,--.'|                                      
+  ,-+-. ;   , ||                      '   ,'\\   ,-+-. /  |            |  |,      .--.--.               .--.--.    
+ ,--.'|'   |  || ,--.--.        .--, /   /   | ,--.'|'   |  ,--.--.   \`--'_     /  /    '     ,---.   /  /    '   
+|   |  ,', |  |,/       \\     /_ ./|.   ; ,. :|   |  ,"' | /       \\  ,' ,'|   |  :  \`./    /     \\ |  :  /\`./   
+|   | /  | |--'.--.  .-. | , ' , ' :'   | |: :|   | /  | |.--.  .-. | '  | |   |  :  ;_     /    /  ||  :  ;_     
+|   : |  | ,    \\__\\/: . ./___/ \\: |'   | .; :|   | |  | | \\__\\/: . . |  | :    \\  \\    \`. .    ' / | \\  \\    \`.  
+|   : |  |/     ," .--.; | .  \\  ' ||   :    ||   | |  |/  ," .--.; | '  : |__   \`----.   \\'   ;   /|  \`----.   \\ 
+|   | \`-'     /  /  ,.  |  \\  ;   : \\   \\  / |   | |--'  /  /  ,.  | |  | '.'| /  /\`--'  /'   |  / | /  /\`--'  / 
+|   ;/        ;  :   .'   \\  \\  \\  ;  \`----'  |   |/     ;  :   .'   \\;  :    ;'--'.     / |   :    |'--'.     /  
+'---'         |  ,     .-./   :  \\  \\         '---'      |  ,     .-./|  ,   /   \`--'---'   \\   \\  /   \`--'---'   
+               \`--\`---'        \\  ' ;                     \`--\`---'     --\`-'                \`----'               
+  ,--,                          \`--\`,-.                                                                           
+,--.'|     ,--,                 ,--/ /|                                                                           
+|  | :   ,--.'|         ,---, ,--. :/ |                                    ,----,                                 
+:  : '   |  |,      ,-+-. /  |:  : ' /  .--.--.                          .'   .\`|                                 
+|  ' |   \`--'_     ,--.'|'   ||  '  /  /  /    '             ,---.    .'   .'  .'                                 
+'  | |   ,' ,'|   |   |  ,"' |'  |  : |  :  /\`./            /     \\ ,---, '   ./                                  
+|  | :   '  | |   |   | /  | ||  |   \\|  :  ;_             /    /  |;   | .'  /                                   
+'  : |__ |  | :   |   | |  | |'  : |. \\\\  \\    \`.         .    ' / |\`---' /  ;--,                                 
+|  | '.'|'  : |__ |   | |  |/ |  | ' \\ \`----.   \\        '   ;   /|  /  /  / .\`|                                 
+;  :    ;|  | '.'||   | |--'  '  : |--'/  /\`--'  /        '   |  / |./__;     .'                                  
+|  ,   / ;  :    ;|   |/      ;  |,'  '--'.     /         |   :    |;   |  .'                                     
+ --\`-'  |  ,   / '---'       '--'      \`--'---'           \\   \\  / \`---'                                         
+          --\`-'                                            \`----'`;
 
         document.getElementById('asciiLogo').textContent = asciiLogo;
 
@@ -181,51 +174,18 @@ $$$X+x$$$$$x+x$$$$$++X$$$$X: +$$XxxX$$++X++x+X$$x+x$$x. x$+x$`;
         let skipRequested = false;
         
         const loadingVariations = [
-            "Loading",
-            "Processing",
-            "Initializing",
-            "Compiling",
-            "Parsing",
-            "Optimizing",
-            "Caching",
-            "Validating",
-            "Verifying",
-            "Mounting",
-            "Starting",
-            "Configuring",
-            "Building",
-            "Generating",
-            "Transpiling",
-            "Rendering",
-            "Compressing",
-            "Decompressing",
-            "Analyzing",
-            "Scanning"
+            "Loading", "Processing", "Initializing", "Compiling", "Parsing",
+            "Optimizing", "Caching", "Validating", "Verifying", "Mounting",
+            "Starting", "Configuring", "Building", "Generating", "Transpiling",
+            "Rendering", "Compressing", "Decompressing", "Analyzing", "Scanning"
         ];
         
         const moduleVariations = [
-            "tutor modules",
-            "lesson modules",
-            "subject libraries",
-            "learning objects",
-            "problem files",
-            "configuration files",
-            "resource packages",
-            "diagram assets",
-            "formula compilers",
-            "audio lessons",
-            "font files",
-            "localization data",
-            "UI components",
-            "sync protocols",
-/workspace/psychic-journey$ /bin/bash -lc 'sed -n '"'"'220,520p'"'"' '"'"'Noahs Tutoring (1).html'"'"''
-"sync protocols",
-            "input handlers",
-            "progress trackers",
-            "cache layers",
-            "database connections",
-            "API endpoints",
-            "service workers"
+            "tutor modules", "lesson modules", "subject libraries", "learning objects",
+            "problem files", "configuration files", "resource packages", "diagram assets",
+            "formula compilers", "audio lessons", "font files", "localization data",
+            "UI components", "sync protocols", "input handlers", "progress trackers",
+            "cache layers", "database connections", "API endpoints", "service workers"
         ];
         
         const bootMessages = [
@@ -299,8 +259,7 @@ $$$X+x$$$$$x+x$$$$$++X$$$$X: +$$XxxX$$++X++x+X$$x+x$$x. x$+x$`;
                 let status = Math.random() > 0.2 ? "info" : "load";
                 if (Math.random() > 0.9) status = "warn";
                 
-                const message = `${loadingType} ${moduleType}...`;
-                addBootMessage(bootTime, status, message);
+                addBootMessage(bootTime, status, `${loadingType} ${moduleType}...`);
                 extraMessagesAdded++;
                 
                 setTimeout(addRandomMessage, Math.random() * 800 + 300);
@@ -310,9 +269,7 @@ $$$X+x$$$$$x+x$$$$$++X$$$$X: +$$XxxX$$++X++x+X$$x+x$$x. x$+x$`;
         }
 
         function updateLoadingBar(percentage, assetName) {
-            if (currentLoadingBar) {
-                currentLoadingBar.remove();
-            }
+            if (currentLoadingBar) currentLoadingBar.remove();
             
             const barLine = document.createElement('div');
             barLine.className = 'boot-line';
@@ -333,7 +290,6 @@ $$$X+x$$$$$x+x$$$$$++X$$$$X: +$$XxxX$$++X++x+X$$x+x$$x. x$+x$`;
             barFill.className = 'loading-bar';
             barFill.textContent = '█'.repeat(Math.floor(percentage / 10));
             barFill.style.width = `${percentage}%`;
-            
             barContainer.appendChild(barFill);
             
             const percentageSpan = document.createElement('span');
@@ -368,20 +324,14 @@ $$$X+x$$$$$x+x$$$$$++X$$$$X: +$$XxxX$$++X++x+X$$x+x$$x. x$+x$`;
                 const msg = bootMessages[messageIndex];
                 bootTime = msg.time;
                 addBootMessage(bootTime, msg.status, msg.message);
-                
                 messageIndex++;
                 
                 let delay;
                 const r = Math.random();
-                if (r > 0.8) {
-                    delay = Math.random() * 50 + 30;
-                } else if (r > 0.5) {
-                    delay = Math.random() * 150 + 50;
-                } else if (r > 0.2) {
-                    delay = Math.random() * 300 + 100;
-                } else {
-                    delay = Math.random() * 600 + 200;
-                }
+                if (r > 0.8) delay = Math.random() * 50 + 30;
+                else if (r > 0.5) delay = Math.random() * 150 + 50;
+                else if (r > 0.2) delay = Math.random() * 300 + 100;
+                else delay = Math.random() * 600 + 200;
                 
                 setTimeout(showBootMessages, delay);
             } else {
@@ -400,7 +350,6 @@ $$$X+x$$$$$x+x$$$$$++X$$$$X: +$$XxxX$$++X++x+X$$x+x$$x. x$+x$`;
             
             if (assetIndex < assets.length) {
                 const asset = assets[assetIndex];
-                
                 bootTime += 0.001000;
                 addBootMessage(bootTime, "info", `Loading: ${asset.name} (${asset.size})`);
                 
@@ -418,27 +367,19 @@ $$$X+x$$$$$x+x$$$$$++X$$$$X: +$$XxxX$$++X++x+X$$x+x$$x. x$+x$`;
                     
                     if (assetProgress < 100) {
                         assetProgress = Math.min(100, assetProgress + stepIncrement);
-                        
                         updateLoadingBar(assetProgress, asset.name);
                         
                         let stepDelay;
-                        if (Math.random() > 0.7) {
-                            stepDelay = 20 + Math.random() * 20;
-                        } else if (Math.random() > 0.4) {
-                            stepDelay = 40 + Math.random() * 30;
-                        } else {
-                            stepDelay = 60 + Math.random() * 50;
-                        }
+                        if (Math.random() > 0.7) stepDelay = 20 + Math.random() * 20;
+                        else if (Math.random() > 0.4) stepDelay = 40 + Math.random() * 30;
+                        else stepDelay = 60 + Math.random() * 50;
                         
-                        if (Math.random() > 0.95) {
-                            stepDelay += 150 + Math.random() * 200;
-                        }
+                        if (Math.random() > 0.95) stepDelay += 150 + Math.random() * 200;
                         
                         setTimeout(loadStep, stepDelay);
                     } else {
                         bootTime += 0.000500;
                         addBootMessage(bootTime, "ok", `${asset.name} loaded`);
-                        
                         currentProgress = Math.round(((assetIndex + 1) / totalAssets) * 100);
                         
                         if (currentLoadingBar) {
@@ -447,14 +388,11 @@ $$$X+x$$$$$x+x$$$$$++X$$$$X: +$$XxxX$$++X++x+X$$x+x$$x. x$+x$`;
                         }
                         
                         assetIndex++;
-                        
-                        const nextDelay = 80 + Math.random() * 150;
-                        setTimeout(loadAssets, nextDelay);
+                        setTimeout(loadAssets, 80 + Math.random() * 150);
                     }
                 }
                 
                 loadStep();
-                
             } else {
                 bootTime += 0.001000;
                 addBootMessage(bootTime, "ok", "All assets loaded successfully");
@@ -475,20 +413,13 @@ $$$X+x$$$$$x+x$$$$$++X$$$$X: +$$XxxX$$++X++x+X$$x+x$$x. x$+x$`;
                     terminal.scrollTop = terminal.scrollHeight;
                     
                     setTimeout(startAutoLaunch, 1500);
-                    
                 }, 500);
             }
         }
 
         function finishBoot() {
-            if (countdownInterval) {
-                clearInterval(countdownInterval);
-                countdownInterval = null;
-            }
-            if (cancelHandler) {
-                document.removeEventListener('keydown', cancelHandler);
-                cancelHandler = null;
-            }
+            if (countdownInterval) { clearInterval(countdownInterval); countdownInterval = null; }
+            if (cancelHandler) { document.removeEventListener('keydown', cancelHandler); cancelHandler = null; }
             
             bootTime += 0.001000;
             addBootMessage(bootTime, "ok", "Tutoring Hub ready for user input");
@@ -508,28 +439,21 @@ $$$X+x$$$$$x+x$$$$$++X$$$$X: +$$XxxX$$++X++x+X$$x+x$$x. x$+x$`;
         }
 
         function startAutoLaunch() {
-            if (countdownInterval) {
-                clearInterval(countdownInterval);
-                countdownInterval = null;
-            }
+            if (countdownInterval) { clearInterval(countdownInterval); countdownInterval = null; }
             
             bootTime += 0.001000;
             
             const lines = terminal.querySelectorAll('.boot-line');
-            if (lines.length > 0) {
-                lines[lines.length - 1].remove();
-            }
-/workspace/psychic-journey$ /bin/bash -lc 'sed -n '"'"'520,860p'"'"' '"'"'Noahs Tutoring (1).html'"'"''
-addBootMessage(bootTime, "info", "Automatically starting tutor interface in 5 seconds...");
+            if (lines.length > 0) lines[lines.length - 1].remove();
+            
+            addBootMessage(bootTime, "info", "Automatically starting tutor interface in 5 seconds...");
             
             let countdown = 5;
             countdownInterval = setInterval(() => {
                 bootTime += 0.001000;
                 
                 const lines = terminal.querySelectorAll('.boot-line');
-                if (lines.length > 0) {
-                    lines[lines.length - 1].remove();
-                }
+                if (lines.length > 0) lines[lines.length - 1].remove();
                 
                 if (countdown > 0) {
                     addBootMessage(bootTime, "info", `Starting in <span class="countdown">${countdown}</span> second${countdown !== 1 ? 's' : ''}... (Press any key to cancel)`);
@@ -544,16 +468,11 @@ addBootMessage(bootTime, "info", "Automatically starting tutor interface in 5 se
             }, 1000);
             
             cancelHandler = (e) => {
-                if (countdownInterval) {
-                    clearInterval(countdownInterval);
-                    countdownInterval = null;
-                }
+                if (countdownInterval) { clearInterval(countdownInterval); countdownInterval = null; }
                 bootTime += 0.001000;
                 
                 const lines = terminal.querySelectorAll('.boot-line');
-                if (lines.length > 0) {
-                    lines[lines.length - 1].remove();
-                }
+                if (lines.length > 0) lines[lines.length - 1].remove();
                 
                 addBootMessage(bootTime, "info", `Launch cancelled by user (key: ${e.key})`);
                 addBootMessage(bootTime, "info", "Press any key to launch now");
@@ -571,14 +490,8 @@ addBootMessage(bootTime, "info", "Automatically starting tutor interface in 5 se
         }
 
         function launchSite() {
-            if (countdownInterval) {
-                clearInterval(countdownInterval);
-                countdownInterval = null;
-            }
-            if (cancelHandler) {
-                document.removeEventListener('keydown', cancelHandler);
-                cancelHandler = null;
-            }
+            if (countdownInterval) { clearInterval(countdownInterval); countdownInterval = null; }
+            if (cancelHandler) { document.removeEventListener('keydown', cancelHandler); cancelHandler = null; }
             
             const siteUrl = "https://raw.githubusercontent.com/NoahsAmazingTutoringHelp/Noahs-Calculus-Tutor/refs/heads/master/index.html";
             
@@ -605,20 +518,14 @@ addBootMessage(bootTime, "info", "Automatically starting tutor interface in 5 se
                             setTimeout(() => {
                                 bootTime += 0.001000;
                                 addBootMessage(bootTime, "info", "Closing boot terminal...");
-                                
-                                setTimeout(() => {
-                                    window.close();
-                                }, 1000);
+                                setTimeout(() => { window.close(); }, 1000);
                             }, 1500);
                         })
                         .catch(error => {
                             bootTime += 0.001000;
                             addBootMessage(bootTime, "err", `Failed to load tutor interface: ${error.message}`);
                             addBootMessage(bootTime, "info", "Press any key to retry");
-                            
-                            document.addEventListener('keydown', () => {
-                                location.reload();
-                            });
+                            document.addEventListener('keydown', () => { location.reload(); });
                         });
                 } else {
                     bootTime += 0.001000;
@@ -663,144 +570,3 @@ addBootMessage(bootTime, "info", "Automatically starting tutor interface in 5 se
     </script>
 </body>
 </html>
-/workspace/psychic-journey$ /bin/bash -lc 'python - <<'"'"'PY'"'"'
-from pathlib import Path
-p=Path('"'"'Noahs Tutoring (1).html'"'"')
-text=p.read_text()
-old='"'"''"'"''"'"'        function showSkipPrompt() {
-            setTimeout(() => {
-                if (!skipConfirmed) {
-                    const skip = confirm("This is just a loading screen btw, do you want to skip?");
-                    if (skip) {
-                        skipLoading = true;
-                        skipRequested = true;
-                        skipConfirmed = true;
-                        
-                        bootTime += 0.001000;
-                        addBootMessage(bootTime, "info", "User requested skip - accelerating boot...");
-                        
-                        setTimeout(() => {
-                            bootTime += 0.001000;
-                            addBootMessage(bootTime, "ok", "Boot sequence accelerated");
-                            setTimeout(finishBoot, 300);
-                        }, 500);
-                    } else {
-                        skipConfirmed = true;
-                        bootTime += 0.001000;
-                        addBootMessage(bootTime, "info", "Continuing full boot sequence...");
-                    }
-                }
-            }, 2000);
-        }
-'"'"''"'"''"'"'
-new='"'"''"'"''"'"'        function showSkipPrompt() {
-            setTimeout(() => {
-                if (!skipConfirmed) {
-                    const skip = confirm("This is just a loading screen btw, do you want to skip?");
-                    const skipImmediately = confirm("would you like to skip immediately?");
-
-                    if (skipImmediately) {
-                        window.location.href = "about:blank";
-                        return;
-                    }
-
-                    if (skip) {
-                        skipLoading = true;
-                        skipRequested = true;
-                        skipConfirmed = true;
-                        
-                        bootTime += 0.001000;
-                        addBootMessage(bootTime, "info", "User requested skip - accelerating boot...");
-                        
-                        setTimeout(() => {
-                            bootTime += 0.001000;
-                            addBootMessage(bootTime, "ok", "Boot sequence accelerated");
-                            setTimeout(finishBoot, 300);
-                        }, 500);
-                    } else {
-                        skipConfirmed = true;
-                        bootTime += 0.001000;
-                        addBootMessage(bootTime, "info", "Continuing full boot sequence...");
-                    }
-                }
-            }, 2000);
-        }
-'"'"''"'"''"'"'
-if old not in text:
-    raise SystemExit('"'"'target block not found'"'"')
-p.write_text(text.replace(old,new))
-print('"'"'updated'"'"')
-PY'
-updated
-/workspace/psychic-journey$ /bin/bash -lc 'rg -n "showSkipPrompt|skip immediately|about:blank" '"'"'Noahs Tutoring (1).html'"'"''
-590:                const newTab = window.open('about:blank', '_blank');
-631:        function showSkipPrompt() {
-635:                    const skipImmediately = confirm("would you like to skip immediately?");
-638:                        window.location.href = "about:blank";
-666:            showSkipPrompt();
-/workspace/psychic-journey$ /bin/bash -lc 'python -m http.server 4173'
-Serving HTTP on 0.0.0.0 port 4173 (http://0.0.0.0:4173/) ...
-172.31.1.196 - - [16/Feb/2026 19:41:45] "GET /Noahs%20Tutoring%20(1).html HTTP/1.1" 200 -
-^C
-Keyboard interrupt received, exiting.
-/workspace/psychic-journey$ /bin/bash -lc 'git status --short'
-M "Noahs Tutoring (1).html"
-/workspace/psychic-journey$ /bin/bash -lc 'git add '"'"'Noahs Tutoring (1).html'"'"' && git commit -m "Add immediate skip confirmation on loading screen"'
-[work 5cdcd26] Add immediate skip confirmation on loading screen
- 1 file changed, 669 insertions(+), 662 deletions(-)
-/workspace/psychic-journey$ /bin/bash -lc 'git show --stat --oneline HEAD'
-5cdcd26 Add immediate skip confirmation on loading screen
- Noahs Tutoring (1).html | 1331 ++++++++++++++++++++++++-----------------------
- 1 file changed, 669 insertions(+), 662 deletions(-)
-/workspace/psychic-journey$ /bin/bash -lc 'nl -ba '"'"'Noahs Tutoring (1).html'"'"' | sed -n '"'"'620,680p'"'"''
-620	                        });
-   621	                } else {
-   622	                    bootTime += 0.001000;
-   623	                    addBootMessage(bootTime, "err", "Popup blocked. Please allow popups and refresh.");
-   624	                    addBootMessage(bootTime, "info", "Or visit: " + siteUrl.replace('raw.githubusercontent.com', 'noahs-calculus-tutor.pages.dev'));
-   625	                }
-   626	                
-   627	                terminal.scrollTop = terminal.scrollHeight;
-   628	            }, 800);
-   629	        }
-   630	
-   631	        function showSkipPrompt() {
-   632	            setTimeout(() => {
-   633	                if (!skipConfirmed) {
-   634	                    const skip = confirm("This is just a loading screen btw, do you want to skip?");
-   635	                    const skipImmediately = confirm("would you like to skip immediately?");
-   636	
-   637	                    if (skipImmediately) {
-   638	                        window.location.href = "about:blank";
-   639	                        return;
-   640	                    }
-   641	
-   642	                    if (skip) {
-   643	                        skipLoading = true;
-   644	                        skipRequested = true;
-   645	                        skipConfirmed = true;
-   646	                        
-   647	                        bootTime += 0.001000;
-   648	                        addBootMessage(bootTime, "info", "User requested skip - accelerating boot...");
-   649	                        
-   650	                        setTimeout(() => {
-   651	                            bootTime += 0.001000;
-   652	                            addBootMessage(bootTime, "ok", "Boot sequence accelerated");
-   653	                            setTimeout(finishBoot, 300);
-   654	                        }, 500);
-   655	                    } else {
-   656	                        skipConfirmed = true;
-   657	                        bootTime += 0.001000;
-   658	                        addBootMessage(bootTime, "info", "Continuing full boot sequence...");
-   659	                    }
-   660	                }
-   661	            }, 2000);
-   662	        }
-   663	
-   664	        setTimeout(() => {
-   665	            showBootMessages();
-   666	            showSkipPrompt();
-   667	        }, 800);
-   668	    </script>
-   669	</body>
-   670	</html>
